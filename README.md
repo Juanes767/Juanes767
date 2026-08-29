@@ -1,88 +1,237 @@
-# 👋 Hola, soy Juan Esteban
+<div align="center">
 
-<img align="right" width="300" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2V4dGZ0N3R6cWZ0bWZ6a3Q2bWZ6cWZ0bWZ6a3Q2bWZ6/3o7TKsQ8UQq8xX4Y9W/giphy.gif">
+# ❄️ JUAN ESTEBAN
 
-### 💻 Estudiante de Programación
+### `Estudiante de Programación • Web Development`
 
-Soy estudiante de programación y actualmente estoy enfocándome en **desarrollo web**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:101820,100:7DD3FC&height=180&section=header&text=JUAN%20ESTEBAN&fontSize=42&fontColor=E0F2FE&animation=fadeIn&fontAlignY=35&desc=Estudiante%20de%20Programación%20%7C%20Frontend%20%7C%20JavaScript&descAlignY=55&descSize=16"/>
 
-Me gusta aprender construyendo cosas, experimentar con nuevas tecnologías y entender cómo funcionan las aplicaciones que uso todos los días.
-
-Mi objetivo es seguir creciendo como desarrollador y eventualmente trabajar como **Full-Stack Developer**.
+</div>
 
 ---
 
-## 🚀 Sobre mí
-
-* 🎓 Estudiante de programación
-* 🌐 Enfocado en desarrollo web
-* 💻 Actualmente aprendiendo y practicando **JavaScript**
-* 🎨 Me interesa especialmente el **Frontend**
-* 🧠 Me gusta aprender por mi cuenta y resolver problemas
-* 🔧 Siempre estoy experimentando con nuevas herramientas
-* 🐧 Usuario de **Linux**
-* 🎮 También me gustan los videojuegos
-* 🚗 Fanático de los autos y los camiones
-* 🏋️ El gimnasio también forma parte de mi día a día
-
----
-
-## 🛠️ Tecnologías
-
-### Lenguajes
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
-
-### Herramientas
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-</p>
-
----
-
-## 📚 Actualmente
+## 🧊 Sobre mí
 
 ```text
-HTML        ████████████████████  90%
-CSS         ██████████████████░░  80%
-JavaScript  ███████████████░░░░░  65%
-Git         ██████████████░░░░░░  60%
-Node.js     ████████░░░░░░░░░░░░  35%
+🎓 Estudiante de Programación
+💻 Enfocado principalmente en desarrollo web
+🌐 Aprendiendo Frontend
+📚 Construyendo mis bases en JavaScript
+🐧 Usuario de Linux
+🧠 Me gusta aprender por mi cuenta y practicar construyendo
 ```
 
-> "The best way to learn is to build."
+Actualmente estoy aprendiendo programación y desarrollando mis bases para poder crear aplicaciones web cada vez más completas.
+
+Me interesa especialmente el **Frontend**, pero mi objetivo a largo plazo es llegar a ser **Full-Stack Developer**.
+
+Por ahora estoy concentrado en entender bien los fundamentos antes de pasar a cosas más avanzadas.
 
 ---
 
-## 🎯 Objetivo
+## 💻 Lo que estoy aprendiendo
 
-Seguir mejorando mis habilidades en desarrollo web, crear proyectos cada vez más completos y construir una base sólida para convertirme en **Full-Stack Developer**.
+### 🌐 HTML
 
-Por ahora, estoy concentrado en dominar los fundamentos antes de llenar mi GitHub de proyectos.
+He trabajado con los fundamentos de HTML y la estructura de páginas web.
 
----
-
-## ❄️
-
-<p align="center">
-  <i>"Power is not given. It is taken."</i>
-</p>
-
-<p align="center">
-  <b>— Esdeath</b>
-</p>
+* Estructura básica de documentos HTML
+* Etiquetas y elementos
+* Títulos, párrafos y enlaces
+* Imágenes
+* Listas
+* Formularios y elementos básicos
+* Estructuración semántica
+* Organización del contenido de una página
 
 ---
 
+### 🎨 CSS
+
+En CSS he estado aprendiendo a convertir estructuras HTML en interfaces más completas.
+
+* Selectores
+* Clases e IDs
+* Colores y tipografías
+* Márgenes y padding
+* Bordes
+* `display`
+* Flexbox
+* Posicionamiento
+* Tamaños y unidades
+* Diseño responsive
+* Organización y estilos de interfaces
+* Tailwind CSS a nivel básico
+
+También he trabajado con fuentes como **Poppins** y diferentes combinaciones de colores para diseñar interfaces.
+
+---
+
+### ⚡ JavaScript
+
+Actualmente estoy construyendo mis fundamentos de JavaScript.
+
+```text
+Variables
+   ↓
+Operadores
+   ↓
+Condiciones
+   ↓
+Booleanos
+   ↓
+Bucles
+   ↓
+for loops
+   ↓
+Funciones
+   ↓
+Práctica
+```
+
+He estado estudiando y practicando conceptos como:
+
+* Variables
+* Tipos de datos
+* Operadores
+* Booleanos
+* `if / else`
+* Condiciones
+* Comparaciones
+* Bucles
+* `for`
+* `range`
+* Funciones básicas
+* Lógica de programación
+* Resolución de problemas
+
+Mi prioridad ahora mismo es **entender bien la lógica de programación** antes de avanzar hacia conceptos más complejos.
+
+---
+
+## 🟢 Node.js
+
+Estoy comenzando a familiarizarme con Node.js.
+
+Por ahora he aprendido principalmente a:
+
+* Inicializar proyectos
+* Instalar paquetes
+* Utilizar `npm`
+* Trabajar con dependencias
+* Ejecutar proyectos desde la terminal
+
+```bash
+npm install
+npm run
+```
+
+Todavía estoy aprendiendo Node.js, así que es una de las tecnologías que quiero estudiar más adelante.
+
+---
+
+## 🛠️ Tecnologías & herramientas
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Profile%20views&color=58A6FF&style=flat" />
+
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/Tailwind-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=7DD3FC"/>
+
 </p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=7DD3FC"/>
+
+</p>
+
+---
+
+## 📚 Actualmente estudiando
+
+```text
+HTML & CSS
+████████████░░░░░░░░
+
+JavaScript
+███████░░░░░░░░░░░░░
+
+Git & GitHub
+██████░░░░░░░░░░░░░░
+
+Node.js
+███░░░░░░░░░░░░░░░░░
+```
+
+> Estas barras representan aproximadamente mi nivel de familiaridad actual,
+> no un porcentaje oficial de conocimiento.
+
+---
+
+## 🎯 Mi objetivo
+
+Quiero seguir construyendo una base sólida en programación y desarrollo web.
+
+Mi camino actualmente se ve así:
+
+```text
+HTML
+  ↓
+CSS
+  ↓
+JavaScript
+  ↓
+Git & GitHub
+  ↓
+Frontend
+  ↓
+Node.js
+  ↓
+Backend
+  ↓
+Full-Stack 🚀
+```
+
+No tengo prisa por saltarme pasos.
+
+Prefiero **entender los fundamentos, practicar y construir proyectos** mientras voy avanzando.
+
+---
+
+## 🧠 Más allá del código
+
+También me interesan:
+
+* 🏋️ Entrenamiento y gimnasio
+* 🚗 Autos
+* 🚛 Camiones
+* 🎮 Videojuegos
+* 🐧 Linux
+* 🎵 Música
+* 💻 Tecnología
+
+---
+
+## ❄️ Philosophy
+
+<div align="center">
+
+### `Learn. Build. Break. Fix. Repeat.`
+
+**Siempre aprendiendo algo nuevo.**
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7DD3FC,50:101820,100:0D1117&height=120&section=footer"/>
+
+</div>
+
