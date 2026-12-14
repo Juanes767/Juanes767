@@ -73,7 +73,7 @@ I'm still building my foundation, so this stack represents technologies I'm lear
 ## 04 — Featured projects
 
 <p align="center">
-  <a href="https://github.com/Juanes767/tareasemana3">
+  <a href="https://github.com/Juanes767/agrovida">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Juanes767&repo=tareasemana3&theme=transparent&hide_border=true&title_color=B9A5F5&text_color=C9D1D9&icon_color=B9A5F5"/>
   </a>
 </p>
