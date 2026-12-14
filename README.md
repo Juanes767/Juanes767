@@ -1,24 +1,27 @@
+
 # JUAN ESTEBAN
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:251B3D&height=200&section=header&text=JUAN%20ESTEBAN&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Building%20ideas%20into%20code.&descSize=16&descColor=B9A5F5&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:0D1117,100:251B3D\&height=200\&section=header\&text=JUAN%20ESTEBAN\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=42\&desc=Building%20ideas%20into%20code.\&descSize=16\&descColor=B9A5F5\&animation=fadeIn)"/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:251B3D&height=200&section=header&text=JUAN%20ESTEBAN&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Building%20ideas%20into%20code.&descSize=16&descColor=B9A5F5&animation=fadeIn"/>
+</p>
 
-\<p align="center">
-&#x20; \<b>AI & Data Science Engineering Student · Developer · Linux Enthusiast\</b>
-\</p>
+<p align="center">
+  <strong>AI & Data Science Engineering Student</strong>
+  <br/>
+  Developer · Linux Enthusiast
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Juanes767](https://github.com/Juanes767)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=flat-square\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=B9A5F5](https://img.shields.io/badge/Linux-0D1117?style=flat-square\&logo=linux\&logoColor=B9A5F5)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Always%20Learning-0D1117?style=flat-square&logo=bookstack&logoColor=B9A5F5](https://img.shields.io/badge/Always%20Learning-0D1117?style=flat-square\&logo=bookstack\&logoColor=B9A5F5)"/>
-\</p>
+<p align="center">
+  <a href="https://github.com/Juanes767">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=B9A5F5"/>
+  <img src="https://img.shields.io/badge/Always%20Learning-0D1117?style=flat-square&logo=bookstack&logoColor=B9A5F5"/>
+</p>
 
 ---
 
-## `01` — About me
+## 01 — About me
 
 I'm an **Artificial Intelligence and Data Science Engineering student**, currently building my path in technology and software development.
 
@@ -36,63 +39,65 @@ I believe in learning by doing: experimenting, solving problems and building pro
 
 ---
 
-## `02` — Tech stack
+## 02 — Tech stack
 
 **Currently exploring**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs&theme=dark](https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs\&theme=dark)"/> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs&theme=dark"/>
+</p>
 
 **Tools & environment**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,bash,npm&theme=dark](https://skillicons.dev/icons?i=git,github,linux,vscode,bash,npm\&theme=dark)"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,bash,npm&theme=dark"/>
+</p>
 
 I'm still building my foundation, so this stack represents technologies I'm learning and experimenting with.
 
 ---
 
-## `03` — Learning roadmap
+## 03 — Learning roadmap
 
-| Area                    | Current focus                                 |
-| :---------------------- | :-------------------------------------------- |
-| HTML & CSS              | Web structure and interface design            |
-| JavaScript              | Logic, functions and programming fundamentals |
-| Git & GitHub            | Version control and project management        |
-| Node.js                 | Introduction to backend development           |
-| Python                  | Programming and data science                  |
-| Artificial Intelligence | Machine Learning and intelligent systems      |
-
----
-
-## `04` — Featured projects
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Juanes767/tareasemana3](https://github.com/Juanes767/tareasemana3)">
-&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Juanes767&repo=tareasemana3&theme=transparent&hide_border=true&title_color=B9A5F5&text_color=C9D1D9&icon_color=B9A5F5](https://github-readme-stats.vercel.app/api/pin/?username=Juanes767\&repo=tareasemana3\&theme=transparent\&hide_border=true\&title_color=B9A5F5\&text_color=C9D1D9\&icon_color=B9A5F5)"/>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://agrovida-peach.vercel.app/](https://agrovida-peach.vercel.app/)">
-&#x20;   \<b>AgroVida\</b>
-&#x20; \</a>
-&#x20; \<br/>
-&#x20; Web project focused on bioinputs and sustainable agriculture.
-\</p>
+| Area | Current focus |
+|:---|:---|
+| HTML & CSS | Web structure and interface design |
+| JavaScript | Logic, functions and programming fundamentals |
+| Git & GitHub | Version control and project management |
+| Node.js | Introduction to backend development |
+| Python | Programming and data science |
+| Artificial Intelligence | Machine Learning and intelligent systems |
 
 ---
 
-## `05` — GitHub activity
+## 04 — Featured projects
 
-\<p align="center">
-&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=Juanes767&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=B9A5F5&text_color=C9D1D9&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Juanes767\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=B9A5F5\&icon_color=B9A5F5\&text_color=C9D1D9\&include_all_commits=true)"/>
-&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Juanes767&layout=compact&hide_border=true&bg_color=0D1117&title_color=B9A5F5&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Juanes767\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=B9A5F5\&text_color=C9D1D9)"/>
-\</p>
+<p align="center">
+  <a href="https://github.com/Juanes767/tareasemana3">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Juanes767&repo=tareasemana3&theme=transparent&hide_border=true&title_color=B9A5F5&text_color=C9D1D9&icon_color=B9A5F5"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://agrovida-peach.vercel.app/">
+    <strong>AgroVida</strong>
+  </a>
+  <br/>
+  Web project focused on bioinputs and sustainable agriculture.
+</p>
 
 ---
 
-## `06` — Beyond programming
+## 05 — GitHub activity
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Juanes767&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=B9A5F5&text_color=C9D1D9&include_all_commits=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juanes767&layout=compact&hide_border=true&bg_color=0D1117&title_color=B9A5F5&text_color=C9D1D9"/>
+</p>
+
+---
+
+## 06 — Beyond programming
 
 Outside the world of code, I enjoy:
 
@@ -104,8 +109,8 @@ Outside the world of code, I enjoy:
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:251B3D,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:251B3D,100:0D1117\&height=100\&section=footer)"/>
-&#x20; \<br/>
-&#x20; \<code>LEARN · BUILD · EXPLORE · REPEAT\</code>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:251B3D,100:0D1117&height=100&section=footer"/>
+  <br/>
+  <code>LEARN · BUILD · EXPLORE · REPEAT</code>
+</p>
