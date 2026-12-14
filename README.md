@@ -1,237 +1,111 @@
-<div align="center">
+# JUAN ESTEBAN
 
-# ❄️ JUAN ESTEBAN
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:251B3D&height=200&section=header&text=JUAN%20ESTEBAN&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Building%20ideas%20into%20code.&descSize=16&descColor=B9A5F5&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:0D1117,100:251B3D\&height=200\&section=header\&text=JUAN%20ESTEBAN\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=42\&desc=Building%20ideas%20into%20code.\&descSize=16\&descColor=B9A5F5\&animation=fadeIn)"/>
+\</p>
 
-### `Estudiante de Programación • Web Development`
+\<p align="center">
+&#x20; \<b>AI & Data Science Engineering Student · Developer · Linux Enthusiast\</b>
+\</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:101820,100:7DD3FC&height=180&section=header&text=JUAN%20ESTEBAN&fontSize=42&fontColor=E0F2FE&animation=fadeIn&fontAlignY=35&desc=Estudiante%20de%20Programación%20%7C%20Frontend%20%7C%20JavaScript&descAlignY=55&descSize=16"/>
-
-</div>
-
----
-
-## 🧊 Sobre mí
-
-```text
-🎓 Estudiante de Programación
-💻 Enfocado principalmente en desarrollo web
-🌐 Aprendiendo Frontend
-📚 Construyendo mis bases en JavaScript
-🐧 Usuario de Linux
-🧠 Me gusta aprender por mi cuenta y practicar construyendo
-```
-
-Actualmente estoy aprendiendo programación y desarrollando mis bases para poder crear aplicaciones web cada vez más completas.
-
-Me interesa especialmente el **Frontend**, pero mi objetivo a largo plazo es llegar a ser **Full-Stack Developer**.
-
-Por ahora estoy concentrado en entender bien los fundamentos antes de pasar a cosas más avanzadas.
+\<p align="center">
+&#x20; \<a href="[https://github.com/Juanes767](https://github.com/Juanes767)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=flat-square\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=B9A5F5](https://img.shields.io/badge/Linux-0D1117?style=flat-square\&logo=linux\&logoColor=B9A5F5)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Always%20Learning-0D1117?style=flat-square&logo=bookstack&logoColor=B9A5F5](https://img.shields.io/badge/Always%20Learning-0D1117?style=flat-square\&logo=bookstack\&logoColor=B9A5F5)"/>
+\</p>
 
 ---
 
-## 💻 Lo que estoy aprendiendo
+## `01` — About me
 
-### 🌐 HTML
+I'm an **Artificial Intelligence and Data Science Engineering student**, currently building my path in technology and software development.
 
-He trabajado con los fundamentos de HTML y la estructura de páginas web.
+I'm interested in understanding how technology works, developing software and exploring the possibilities of Artificial Intelligence.
 
-* Estructura básica de documentos HTML
-* Etiquetas y elementos
-* Títulos, párrafos y enlaces
-* Imágenes
-* Listas
-* Formularios y elementos básicos
-* Estructuración semántica
-* Organización del contenido de una página
+Currently focused on strengthening my programming fundamentals and learning web development while gradually exploring more advanced areas of computing.
 
----
+- 🎓 AI & Data Science Engineering student.
+- 💻 Exploring frontend development.
+- ⚡ Learning JavaScript and programming fundamentals.
+- 🐧 Linux enthusiast.
+- 🧠 Interested in Artificial Intelligence, Machine Learning and software development.
 
-### 🎨 CSS
-
-En CSS he estado aprendiendo a convertir estructuras HTML en interfaces más completas.
-
-* Selectores
-* Clases e IDs
-* Colores y tipografías
-* Márgenes y padding
-* Bordes
-* `display`
-* Flexbox
-* Posicionamiento
-* Tamaños y unidades
-* Diseño responsive
-* Organización y estilos de interfaces
-* Tailwind CSS a nivel básico
-
-También he trabajado con fuentes como **Poppins** y diferentes combinaciones de colores para diseñar interfaces.
+I believe in learning by doing: experimenting, solving problems and building projects along the way.
 
 ---
 
-### ⚡ JavaScript
+## `02` — Tech stack
 
-Actualmente estoy construyendo mis fundamentos de JavaScript.
+**Currently exploring**
 
-```text
-Variables
-   ↓
-Operadores
-   ↓
-Condiciones
-   ↓
-Booleanos
-   ↓
-Bucles
-   ↓
-for loops
-   ↓
-Funciones
-   ↓
-Práctica
-```
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs&theme=dark](https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs\&theme=dark)"/> \</p>
 
-He estado estudiando y practicando conceptos como:
+**Tools & environment**
 
-* Variables
-* Tipos de datos
-* Operadores
-* Booleanos
-* `if / else`
-* Condiciones
-* Comparaciones
-* Bucles
-* `for`
-* `range`
-* Funciones básicas
-* Lógica de programación
-* Resolución de problemas
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,bash,npm&theme=dark](https://skillicons.dev/icons?i=git,github,linux,vscode,bash,npm\&theme=dark)"/>
+\</p>
 
-Mi prioridad ahora mismo es **entender bien la lógica de programación** antes de avanzar hacia conceptos más complejos.
+I'm still building my foundation, so this stack represents technologies I'm learning and experimenting with.
 
 ---
 
-## 🟢 Node.js
+## `03` — Learning roadmap
 
-Estoy comenzando a familiarizarme con Node.js.
-
-Por ahora he aprendido principalmente a:
-
-* Inicializar proyectos
-* Instalar paquetes
-* Utilizar `npm`
-* Trabajar con dependencias
-* Ejecutar proyectos desde la terminal
-
-```bash
-npm install
-npm run
-```
-
-Todavía estoy aprendiendo Node.js, así que es una de las tecnologías que quiero estudiar más adelante.
+| Area                    | Current focus                                 |
+| :---------------------- | :-------------------------------------------- |
+| HTML & CSS              | Web structure and interface design            |
+| JavaScript              | Logic, functions and programming fundamentals |
+| Git & GitHub            | Version control and project management        |
+| Node.js                 | Introduction to backend development           |
+| Python                  | Programming and data science                  |
+| Artificial Intelligence | Machine Learning and intelligent systems      |
 
 ---
 
-## 🛠️ Tecnologías & herramientas
+## `04` — Featured projects
 
-<p align="center">
+\<p align="center">
+&#x20; \<a href="[https://github.com/Juanes767/tareasemana3](https://github.com/Juanes767/tareasemana3)">
+&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Juanes767&repo=tareasemana3&theme=transparent&hide_border=true&title_color=B9A5F5&text_color=C9D1D9&icon_color=B9A5F5](https://github-readme-stats.vercel.app/api/pin/?username=Juanes767\&repo=tareasemana3\&theme=transparent\&hide_border=true\&title_color=B9A5F5\&text_color=C9D1D9\&icon_color=B9A5F5)"/>
+&#x20; \</a>
+\</p>
 
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=7DD3FC"/>
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=7DD3FC"/>
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=7DD3FC"/>
-<img src="https://img.shields.io/badge/Tailwind-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=7DD3FC"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=7DD3FC"/>
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=7DD3FC"/>
-<img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=7DD3FC"/>
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=7DD3FC"/>
-
-</p>
+\<p align="center">
+&#x20; \<a href="[https://agrovida-peach.vercel.app/](https://agrovida-peach.vercel.app/)">
+&#x20;   \<b>AgroVida\</b>
+&#x20; \</a>
+&#x20; \<br/>
+&#x20; Web project focused on bioinputs and sustainable agriculture.
+\</p>
 
 ---
 
-## 📚 Actualmente estudiando
+## `05` — GitHub activity
 
-```text
-HTML & CSS
-████████████░░░░░░░░
-
-JavaScript
-███████░░░░░░░░░░░░░
-
-Git & GitHub
-██████░░░░░░░░░░░░░░
-
-Node.js
-███░░░░░░░░░░░░░░░░░
-```
-
-> Estas barras representan aproximadamente mi nivel de familiaridad actual,
-> no un porcentaje oficial de conocimiento.
+\<p align="center">
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=Juanes767&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=B9A5F5&text_color=C9D1D9&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Juanes767\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=B9A5F5\&icon_color=B9A5F5\&text_color=C9D1D9\&include_all_commits=true)"/>
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Juanes767&layout=compact&hide_border=true&bg_color=0D1117&title_color=B9A5F5&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Juanes767\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=B9A5F5\&text_color=C9D1D9)"/>
+\</p>
 
 ---
 
-## 🎯 Mi objetivo
+## `06` — Beyond programming
 
-Quiero seguir construyendo una base sólida en programación y desarrollo web.
+Outside the world of code, I enjoy:
 
-Mi camino actualmente se ve así:
-
-```text
-HTML
-  ↓
-CSS
-  ↓
-JavaScript
-  ↓
-Git & GitHub
-  ↓
-Frontend
-  ↓
-Node.js
-  ↓
-Backend
-  ↓
-Full-Stack 🚀
-```
-
-No tengo prisa por saltarme pasos.
-
-Prefiero **entender los fundamentos, practicar y construir proyectos** mientras voy avanzando.
+- 🏋️ Strength training.
+- 🎮 Video games.
+- 🎵 Music.
+- 🚗 Automotive culture.
+- 🐧 Exploring Linux and open-source software.
 
 ---
 
-## 🧠 Más allá del código
-
-También me interesan:
-
-* 🏋️ Entrenamiento y gimnasio
-* 🚗 Autos
-* 🚛 Camiones
-* 🎮 Videojuegos
-* 🐧 Linux
-* 🎵 Música
-* 💻 Tecnología
-
----
-
-## ❄️ Philosophy
-
-<div align="center">
-
-### `Learn. Build. Break. Fix. Repeat.`
-
-**Siempre aprendiendo algo nuevo.**
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7DD3FC,50:101820,100:0D1117&height=120&section=footer"/>
-
-</div>
-
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:251B3D,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:251B3D,100:0D1117\&height=100\&section=footer)"/>
+&#x20; \<br/>
+&#x20; \<code>LEARN · BUILD · EXPLORE · REPEAT\</code>
+\</p>
