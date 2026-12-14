@@ -74,14 +74,20 @@ I'm still building my foundation, so this stack represents technologies I'm lear
 
 <p align="center">
   <a href="https://agrovida-peach.vercel.app/">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Juanes767&repo=agrovida&theme=transparent&hide_border=true&title_color=B9A5F5&text_color=C9D1D9&icon_color=B9A5F5"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Juanes767&repo=agrovida&theme=transparent&hide_border=true&title_color=B9A5F5&text_color=C9D1D9&icon_color=B9A5F5" alt="AgroVida repository card"/>
   </a>
 </p>
 
 <p align="center">
-  <strong>AgroVida</strong>
+  <a href="https://agrovida-peach.vercel.app/">
+    <strong>AgroVida</strong>
+  </a>
   <br/>
   Web project focused on bioinputs and sustainable agriculture.
+  <br/>
+  <a href="https://github.com/Juanes767/agrovida">View repository</a>
+  ·
+  <a href="https://agrovida-peach.vercel.app/">Visit website</a>
 </p>
 
 ---
@@ -89,8 +95,8 @@ I'm still building my foundation, so this stack represents technologies I'm lear
 ## 05 — GitHub activity
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Juanes767&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=B9A5F5&text_color=C9D1D9&include_all_commits=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juanes767&layout=compact&hide_border=true&bg_color=0D1117&title_color=B9A5F5&text_color=C9D1D9"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Juanes767&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=B9A5F5&text_color=C9D1D9&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juanes767&layout=compact&hide_border=true&bg_color=0D1117&title_color=B9A5F5&text_color=C9D1D9" alt="Most used languages"/>
 </p>
 
 ---
