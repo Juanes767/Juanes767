@@ -73,15 +73,13 @@ I'm still building my foundation, so this stack represents technologies I'm lear
 ## 04 — Featured projects
 
 <p align="center">
-  <a href="https://agrovida-peach.vercel.app/">
+  <a href="https://github.com/Juanes767/agrovida">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Juanes767&repo=agrovida&theme=transparent&hide_border=true&title_color=B9A5F5&text_color=C9D1D9&icon_color=B9A5F5" alt="AgroVida repository card"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://agrovida-peach.vercel.app/">
-    <strong>AgroVida</strong>
-  </a>
+  <strong>AgroVida</strong>
   <br/>
   Web project focused on bioinputs and sustainable agriculture.
   <br/>
