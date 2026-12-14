@@ -93,7 +93,7 @@ I'm still building my foundation, so this stack represents technologies I'm lear
 ## 05 — GitHub activity
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Juanes767&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=B9A5F5&text_color=C9D1D9&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Juanes767&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=B9A5F5&text_color=C9D1D9" alt="GitHub statistics"/>
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juanes767&layout=compact&hide_border=true&bg_color=0D1117&title_color=B9A5F5&text_color=C9D1D9" alt="Most used languages"/>
 </p>
 
